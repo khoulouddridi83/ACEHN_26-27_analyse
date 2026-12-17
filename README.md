@@ -1,11 +1,10 @@
 # ACEHN_26-27_analyse
 projets pour le cours de méthode et outils d'analyse 
 
-
-# Exercice 2a – All the Things You Do
-
-Voici le diagramme présentant les réponses
-
+```mermaid
+flowchart TD
+    A["Questionnaire Ex2a<br/>All the Things You Do"]
+```
 flowchart TD
     A["Questionnaire Ex2a<br/>All the Things You Do"]
 
