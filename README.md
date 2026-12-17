@@ -5,8 +5,6 @@ projets pour le cours de méthode et outils d'analyse
 flowchart TD
     A["Questionnaire Ex2a<br/>All the Things You Do"]
 ```
-flowchart TD
-    A["Questionnaire Ex2a<br/>All the Things You Do"]
 
     A --> B["Sophie Martin"]
     A --> C["Karim Benali"]
