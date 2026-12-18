@@ -1,36 +1,68 @@
 # ACEHN_26-27_analyse
 projets pour le cours de méthode et outils d'analyse 
 
-```mermaid
-flowchart TD
-    A["Questionnaire Ex2a<br/>All the Things You Do"]
-```
+classDiagram
 
-    A --> B["Sophie Martin"]
-    A --> C["Karim Benali"]
-    A --> D["Julie Moreau"]
+class QuestionnaireEx2a {
+    +s1
+    +String Title
+    +String Description
+    +Integer NombreDeReponses
+}
 
-    B --> E["Assistante administrative"]
-    C --> F["Responsable des opérations"]
-    D --> G["Chargée de clientèle"]
+class SophieMartin {
+    +s2
+    +String Poste : Assistante administrative
+    +String TachesAppreciees : Création et conception
+    +String TachesMoinsAppreciees : Saisie et traitement de données
+    +String Frequence : Une fois par jour
+    +String TachesReportees : Tâches administratives
+    +String TachesFacultatives : Veille professionnelle
+    +String TachesFondamentales : Planification et organisation
+    +String TachesFastidieuses : Saisie de données
+    +String Competences : Créativité et innovation
+    +String TempsConsacre : Gestion administrative
+    +String Ressources : Achat de matériel et équipements
+}
 
-    E --> H["Gestion des dossiers"]
-    E --> I["Classement et organisation"]
-    E --> J["Accueil et administration"]
+class KarimBenali {
+    +s3
+    +String Poste : Responsable des opérations
+    +String TachesAppreciees : Organisation et planification
+    +String TachesMoinsAppreciees : Réunions fréquentes
+    +String Frequence : Plusieurs fois par semaine
+    +String TachesReportees : Rédaction de rapports
+    +String TachesFacultatives : Formation et apprentissage
+    +String TachesFondamentales : Communication
+    +String TachesFastidieuses : Classement et archivage
+    +String Competences : Rigueur et précision
+    +String TempsConsacre : Réunions et communication
+    +String Ressources : Logiciels et outils numériques
+}
 
-    F --> K["Coordination des équipes"]
-    F --> L["Suivi des activités"]
-    F --> M["Gestion des priorités"]
+class JulieMoreau {
+    +s4
+    +String Poste : Chargée de clientèle
+    +String TachesAppreciees : Communication et échanges
+    +String TachesMoinsAppreciees : Tâches répétitives
+    +String Frequence : Une fois par semaine
+    +String TachesReportees : Préparation de réunions
+    +String TachesFacultatives : Recherche de nouvelles idées
+    +String TachesFondamentales : Conception et création
+    +String TachesFastidieuses : Vérification des informations
+    +String Competences : Capacité d'analyse
+    +String TempsConsacre : Recherche et analyse
+    +String Ressources : Formation professionnelle
+}
 
-    G --> N["Réponse aux clients"]
-    G --> O["Traitement des demandes"]
-    G --> P["Résolution des problèmes"]
+QuestionnaireEx2a "1" --> "1" SophieMartin : Réponse
+QuestionnaireEx2a "1" --> "1" KarimBenali : Réponse
+QuestionnaireEx2a "1" --> "1" JulieMoreau : Réponse
 
-    H --> Q["Fréquence des tâches"]
-    K --> Q["Fréquence des tâches"]
-    N --> Q
+K --> Q : s5
+N --> Q
 
-    Q --> R["Importance des activités"]
-    R --> S["Temps consacré"]
-    S --> T["Ressources mobilisées"]
-    T --> U["Difficultés rencontrées"]
+Q --> R : s6
+R --> S : s7
+S --> T : s8
+T --> U : s9
