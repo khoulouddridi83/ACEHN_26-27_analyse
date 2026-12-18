@@ -1,17 +1,17 @@
 # ACEHN_26-27_analyse
 projets pour le cours de méthode et outils d'analyse 
 
+
+```mermaid
 classDiagram
 
-class QuestionnaireEx2a {
-    +s1
+class QuestionnaireEx2a["Questionnaire Ex2a - All the Things You Do"] {
     +String Title
     +String Description
     +Integer NombreDeReponses
 }
 
-class SophieMartin {
-    +s2
+class SophieMartin["Sophie Martin"] {
     +String Poste : Assistante administrative
     +String TachesAppreciees : Création et conception
     +String TachesMoinsAppreciees : Saisie et traitement de données
@@ -25,8 +25,7 @@ class SophieMartin {
     +String Ressources : Achat de matériel et équipements
 }
 
-class KarimBenali {
-    +s3
+class KarimBenali["Karim Benali"] {
     +String Poste : Responsable des opérations
     +String TachesAppreciees : Organisation et planification
     +String TachesMoinsAppreciees : Réunions fréquentes
@@ -40,8 +39,7 @@ class KarimBenali {
     +String Ressources : Logiciels et outils numériques
 }
 
-class JulieMoreau {
-    +s4
+class JulieMoreau["Julie Moreau"] {
     +String Poste : Chargée de clientèle
     +String TachesAppreciees : Communication et échanges
     +String TachesMoinsAppreciees : Tâches répétitives
@@ -58,11 +56,4 @@ class JulieMoreau {
 QuestionnaireEx2a "1" --> "1" SophieMartin : Réponse
 QuestionnaireEx2a "1" --> "1" KarimBenali : Réponse
 QuestionnaireEx2a "1" --> "1" JulieMoreau : Réponse
-
-K --> Q : s5
-N --> Q
-
-Q --> R : s6
-R --> S : s7
-S --> T : s8
-T --> U : s9
+```
